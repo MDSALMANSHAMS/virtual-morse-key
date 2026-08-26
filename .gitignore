@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+.vscode/
+.idea/
+*.log
+
+# Third-party reference screenshot -- kept locally, not redistributed.
+example_img.jpeg
+
+# Loose screenshots dropped in the folder
+Screenshot*.png
